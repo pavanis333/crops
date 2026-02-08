@@ -574,5 +574,216 @@ export const quizQuestions = [
     ],
     correct: 2,
     explanation: "90% of India's Soybean is grown in Madhya Pradesh and Maharashtra. It is a Kharif crop rich in protein and used for oil extraction."
+  },
+  // Additional Questions (35 more for comprehensive coverage)
+  {
+    question: "Which state is the largest producer of Rice in India?",
+    options: ["Punjab", "Uttar Pradesh", "West Bengal", "Andhra Pradesh"],
+    correct: 2,
+    explanation: "West Bengal is the largest rice-producing state in India, followed by Uttar Pradesh and Punjab."
+  },
+  {
+    question: "What is the temperature range required for Wheat cultivation?",
+    options: ["5-15°C", "10-25°C", "20-35°C", "25-40°C"],
+    correct: 1,
+    explanation: "Wheat requires 10-25°C during sowing and can tolerate up to 30°C. It is a Rabi (winter) crop."
+  },
+  {
+    question: "Which crop is native to Brazil and was spread globally by the Portuguese?",
+    options: ["Coffee", "Cocoa", "Cashew", "Rubber"],
+    correct: 2,
+    explanation: "Cashew is native to Brazil and was spread to the rest of the world by the Portuguese."
+  },
+  {
+    question: "In which region is Jowar grown only as a Kharif crop?",
+    options: ["Throughout India", "Southern India", "Northern India", "Western India"],
+    correct: 2,
+    explanation: "In Northern India, Jowar is grown only as a Kharif crop. In Southern India, it is grown as both Rabi and Kharif."
+  },
+  {
+    question: "What is the minimum humidity requirement for Tea cultivation?",
+    options: ["Never below 20%", "Never below 30%", "Never below 40%", "Never below 50%"],
+    correct: 2,
+    explanation: "Tea requires humidity that never falls below 40%, along with 150-300 cm rainfall."
+  },
+  {
+    question: "Which two countries are the only major global producers of Jute?",
+    options: ["India and China", "India and Bangladesh", "Bangladesh and China", "India and Pakistan"],
+    correct: 1,
+    explanation: "India and Bangladesh are the only two major global producers of Jute. Bangladesh is #1, India is #2."
+  },
+  {
+    question: "Rubber is native to which continent?",
+    options: ["Africa", "Asia", "South America", "Australia"],
+    correct: 2,
+    explanation: "Rubber is native to South America but is now mainly grown in Southeast Asia."
+  },
+  {
+    question: "Coffee is native to which regions?",
+    options: ["South America", "Africa and Arabia", "Southeast Asia", "Central America"],
+    correct: 1,
+    explanation: "Coffee is native to Africa and Arabia, though it's now grown extensively in other tropical regions."
+  },
+  {
+    question: "Cocoa is native to which region?",
+    options: ["Africa", "South America", "Central America", "Southeast Asia"],
+    correct: 2,
+    explanation: "Cocoa is native to Central America but is now predominantly grown in West Africa."
+  },
+  {
+    question: "What is the optimal water depth range for Makhana cultivation?",
+    options: ["10-30 cm", "30-120 cm", "150-200 cm", "Over 250 cm"],
+    correct: 1,
+    explanation: "Makhana needs a water depth of 30-120 cm. Too deep or too shallow affects seed yield and quality."
+  },
+  {
+    question: "Which state produces 1/3rd of India's Tuar (Pigeon Pea)?",
+    options: ["Madhya Pradesh", "Maharashtra", "Karnataka", "Uttar Pradesh"],
+    correct: 1,
+    explanation: "Maharashtra produces 1/3rd of India's Tuar production, followed by UP, Karnataka, Gujarat, and MP."
+  },
+  {
+    question: "Which state produces 1/3rd of India's Rapeseed and Mustard?",
+    options: ["Punjab", "Haryana", "Rajasthan", "Madhya Pradesh"],
+    correct: 2,
+    explanation: "Rajasthan produces 1/3rd of India's Rapeseed and Mustard, followed by Haryana and MP."
+  },
+  {
+    question: "What is India's pulse productivity compared to world average?",
+    options: ["766 vs 1015 kg/ha (below)", "1015 vs 766 kg/ha (above)", "850 vs 850 kg/ha (equal)", "1200 vs 900 kg/ha (above)"],
+    correct: 0,
+    explanation: "India's productivity at 766 kg/ha is far below the world average of 1015 kg/ha."
+  },
+  {
+    question: "Which crop reduces methane emissions by 18-19% when integrated with aquatic animals?",
+    options: ["Wheat", "Rice", "Maize", "Sugarcane"],
+    correct: 1,
+    explanation: "Integrated rice-aquatic animal systems can reduce methane emissions by 18.1-19.6%."
+  },
+  {
+    question: "Which crop is described as a 'water guzzling crop'?",
+    options: ["Cotton", "Rice", "Sugarcane", "Jute"],
+    correct: 2,
+    explanation: "Sugarcane is described as a water guzzling crop that requires a long warm season and high irrigation."
+  },
+  {
+    question: "What is the crushing season for sugarcane in South India?",
+    options: ["Nov-Feb", "Oct-May", "Jan-Apr", "Jun-Sep"],
+    correct: 1,
+    explanation: "South India has a longer crushing season (Oct-May) compared to North India (Nov-Feb)."
+  },
+  {
+    question: "Which soil type is mentioned as 'Chernozem' for Wheat?",
+    options: ["Black Soil", "Red Soil", "Laterite Soil", "Well-drained Alluvium"],
+    correct: 3,
+    explanation: "Wheat grows in well-drained fertile loamy and clayey soil, including Alluvium and Chernozem."
+  },
+  {
+    question: "What is the maximum growth rate of Bamboo per day?",
+    options: ["0.5 m/day", "1 m/day", "2 m/day", "5 m/day"],
+    correct: 1,
+    explanation: "Bamboo can grow up to 1 meter per day, making it one of the fastest-growing plants."
+  },
+  {
+    question: "Which type of cotton was introduced in India in 2002?",
+    options: ["Organic Cotton", "Bt Cotton", "Hybrid Cotton", "Egyptian Cotton"],
+    correct: 1,
+    explanation: "Bt Cotton was introduced in India in 2002 to address pest and disease vulnerability."
+  },
+  {
+    question: "What is the relative humidity requirement for Jute cultivation?",
+    options: ["50-60%", "60-70%", "70-80%", "80-90%"],
+    correct: 3,
+    explanation: "Jute requires 120-200 cm rainfall with relative humidity of 80-90%."
+  },
+  {
+    question: "Which grain type distinction exists for Rice?",
+    options: ["Basmati and Non-basmati", "Indica and Japonica", "Long and Medium", "White and Brown"],
+    correct: 1,
+    explanation: "There is a distinction between Indica (long grain) and Japonica (short grain) rice varieties."
+  },
+  {
+    question: "How many years has grape cultivation been documented?",
+    options: ["2,000 years", "4,000 years", "8,000 years", "10,000 years"],
+    correct: 2,
+    explanation: "Archaeological evidence suggests grapes have been cultivated for over 8,000 years."
+  },
+  {
+    question: "Which mission focuses on Palm Oil production in India?",
+    options: ["National Food Security Mission", "National Mission on Oilseeds and Oil Palm", "National Bamboo Mission", "National Horticulture Mission"],
+    correct: 1,
+    explanation: "India is focusing on Palm Oil production under the National Mission on Oilseeds and Oil Palm to reduce import dependence."
+  },
+  {
+    question: "Palm Oil is native to which continent?",
+    options: ["Asia", "Africa", "South America", "Australia"],
+    correct: 1,
+    explanation: "Palm Oil is native to Africa but is now mainly produced in Indonesia and Malaysia."
+  },
+  {
+    question: "What weather conditions does Cotton require during flowering?",
+    options: ["Heavy rain", "Clear sky", "Fog", "High winds"],
+    correct: 1,
+    explanation: "Cotton requires clear sky during flowering and moist conditions during threading."
+  },
+  {
+    question: "What type of cropping is Bajra usually grown in?",
+    options: ["Monoculture", "Mixed Cropping", "Intercropping", "Organic farming"],
+    correct: 1,
+    explanation: "Bajra (Pearl Millet) is usually grown as a part of Mixed Cropping and is drought resistant."
+  },
+  {
+    question: "Which crop is often intercropped with coffee, areca nut, and pepper?",
+    options: ["Tea", "Cocoa", "Cardamom", "Rubber"],
+    correct: 2,
+    explanation: "Cardamom is often intercropped with coffee, areca nut, and pepper, and thrives under shaded conditions."
+  },
+  {
+    question: "What is Kodo Millet also known as?",
+    options: ["Bajra", "Varagu", "Ragi", "Jowar"],
+    correct: 1,
+    explanation: "Kodo Millet is also known as Varagu and is grown in MP, Maharashtra, Karnataka, and Tamil Nadu."
+  },
+  {
+    question: "Which crop has the highest rainfall requirement (>200 cm)?",
+    options: ["Rice", "Jute", "Palm Oil", "Tea"],
+    correct: 2,
+    explanation: "Palm Oil requires more than 200 cm of rainfall, one of the highest requirements among crops."
+  },
+  {
+    question: "India is the top global producer of which oilseed crop?",
+    options: ["Soybean", "Groundnut", "Sunflower", "Palm Oil"],
+    correct: 1,
+    explanation: "According to the data, India is the top producer of Groundnut globally."
+  },
+  {
+    question: "Which Rabi crop is frost-sensitive?",
+    options: ["Wheat", "Gram", "Rapeseed and Mustard", "Bajra"],
+    correct: 2,
+    explanation: "Rapeseed and Mustard is a Rabi crop that is frost sensitive."
+  },
+  {
+    question: "Which oilseed crop is described as 'rich in protein'?",
+    options: ["Groundnut", "Soybean", "Sunflower", "Mustard"],
+    correct: 1,
+    explanation: "Soybean is a Kharif crop that is rich in protein and grown mainly in MP and Maharashtra."
+  },
+  {
+    question: "Which cereal crop can be cultivated in both Kharif and Rabi seasons?",
+    options: ["Rice", "Wheat", "Maize", "Cotton"],
+    correct: 2,
+    explanation: "Maize is a versatile crop that can be grown in both Kharif and Rabi seasons."
+  },
+  {
+    question: "Gram (Chickpea) was displaced in NW India due to which agricultural event?",
+    options: ["White Revolution", "Green Revolution", "Blue Revolution", "Golden Revolution"],
+    correct: 1,
+    explanation: "Gram was displaced in NW India due to the Green Revolution which focused on wheat and rice."
+  },
+  {
+    question: "Which crop requires shade and is grown under taller trees like coconut?",
+    options: ["Coffee", "Cocoa", "Cardamom", "Tea"],
+    correct: 1,
+    explanation: "Cocoa requires shade and is commonly grown under taller trees like coconut or areca."
   }
 ];
